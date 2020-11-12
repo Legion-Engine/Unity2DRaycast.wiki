@@ -10,5 +10,6 @@ In this prototype I tried to combine ray tracing with 2D lighting in order to cr
 The prototype I created uses a custom Render pipeline based on Unitys SRP.
 If you want to learn about SRP checkout [Cat Like Codings](https://catlikecoding.com/unity/tutorials/scriptable-render-pipeline/) tutorial on writing a costum SRP.
 For the ray tracing I use a compute shader if you want to learn the basics of Unity compute shader ray tracing I suggest checking out [Three Eyed Ravens Tutorials](http://three-eyed-games.com/2018/05/03/gpu-ray-tracing-in-unity-part-1/)
-
+For denoising I use an image effect shader to progressively sample (as suggested in by three eye raven) in addition I use an edge avoiding atrou blur in an compute shader. If you want to get some insight into the basics of denoising I suggest checking out these two blog post [Filtering](https://alain.xyz/blog/ray-tracing-filtering) [Denoising ](https://alain.xyz/blog/ray-tracing-denoising).
+ 
 # Setting up Unity 
