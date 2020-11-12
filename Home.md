@@ -18,7 +18,7 @@ If you want to get some insight into the basics of denoising I suggest checking 
 If you want to checkout the repository and run unity you will probably get an error. In order to open the Unity project you need to setup Unity SRP.
 Go to the [Unity Graphics Github repository](https://github.com/Unity-Technologies/Graphics) to clone the SRP source files. 
 Make sure to use SRP version 8.x.
-After cloning go find the manifest.json file in the Unity project Packages folder and change the file path for "com.unity.render-pipelines.core" to the location of your cloned source files.
+After cloning go find the manifest.json file in the Unity project packages folder and change the file path for "com.unity.render-pipelines.core" to the location of your cloned SRP source files.
 
 
 
