@@ -14,3 +14,5 @@ For denoising I use an image effect shader to progressively sample (as suggested
 If you want to get some insight into the basics of denoising I suggest checking out these two blog post on [Filtering](https://alain.xyz/blog/ray-tracing-filtering)   and on [Denoising ](https://alain.xyz/blog/ray-tracing-denoising).
  
 # Setting up Unity 
+
+If you want to checkout the repository and run unity you will probably get an error. In order to open the Unity project you need to setup Unity SRP.
